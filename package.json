@@ -1,13 +1,33 @@
 {
   "name": "prometheus-ai-connect",
-  "version": "1.0.0",
-  "description": "Prometheus AI Connect — metrics tools: instant query, range query, series, label names, label values, targets, rules, alerts, metadata, config, flags, runtimeinfo, buildinfo, tsdb status. Servio Protocol sidecar over the Prometheus HTTP API.",
+  "version": "2.0.0",
+  "description": "Prometheus AI Connect \u2014 Goldnat Servio sidecar for Prometheus (monitoring): read-only, hide-list guarded tools over its HTTP API (PromQL instant and range queries with cost caps, series, labels, targets, rules, alerts, metadata). OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["prometheus", "metrics", "monitoring", "promql", "observability", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "prometheus",
+    "metrics",
+    "monitoring",
+    "promql",
+    "observability",
+    "ai",
+    "mcp",
+    "servio"
+  ],
   "author": "Gold Technology",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/chgold/prometheus-ai-connect.git" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chgold/prometheus-ai-connect.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
 }
